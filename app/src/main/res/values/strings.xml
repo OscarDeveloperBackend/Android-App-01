@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">app</string>
+    <string name="centro_de_formacion_profesional">Centro de Formacion Profesional</string>
+    <string name="ingenieria_de_software_con_ia">Ingenieria de Software con IA</string>
+    <string name="acceso">Acceso</string>
+    <string name="descripcion_imagen">Logo del centro de formación</string>
+    <string name="button">Button</string>
+    <string name="calculadora">Calculadora</string>
+    <string name="sumar">Sumar</string>
+    <string name="regresar">Regresar</string>
+    <string name="rp1">0</string>
+    <string name="rp2">0</string>
+    <string name="sumando01">Sumando01</string>
+    <string name="sumando02">Sumando02</string>
+</resources>
